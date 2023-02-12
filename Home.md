@@ -1,5 +1,5 @@
 ## Type of Commit message
-:exclamation: 커밋 내용은 한글로 작성하기 `git commig -m "Feat: 로그인 기능 추가"`
+:exclamation: 커밋 내용은 한글로 작성하기 `git commit -m "Feat: 로그인 기능 추가"`
 
 - Feat : 새로운 기능 추가
 - Fix : 버그 수정
